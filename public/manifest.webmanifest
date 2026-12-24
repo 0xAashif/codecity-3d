@@ -1,0 +1,38 @@
+{
+  "id": "/",
+  "name": "CodeCity 3D — Agentic SDLC Flight Control",
+  "short_name": "CodeCity 3D",
+  "description": "Interactive 3D codebase city with 6 Agentic SDLC roles, AgentShield security auditing, PR blast-radius mapping, and zero-retention local/GitHub scanning.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#090B10",
+  "background_color": "#090B10",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

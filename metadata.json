@@ -1,0 +1,6 @@
+{
+  "name": "CodeCity 3D",
+  "description": "Interactive 3D architectural visualization where software codebases become living miniature cities populated by role-labeled AI coding agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
