@@ -677,7 +677,7 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-44 sm:bottom-36 left-1/2 -translate-x-1/2 z-50 max-w-[calc(100vw-24px)] rounded-lg border border-slate-900/15 dark:border-slate-100/20 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 px-4 py-2 text-xs font-medium shadow-xl whitespace-nowrap"
+          className="fixed bottom-52 sm:bottom-36 left-1/2 -translate-x-1/2 z-50 max-w-[calc(100vw-24px)] rounded-lg border border-slate-900/15 dark:border-slate-100/20 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 px-4 py-2 text-xs font-medium shadow-xl whitespace-nowrap"
         >
           {toastMsg}
         </div>
